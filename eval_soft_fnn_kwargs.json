@@ -1,0 +1,12 @@
+{
+  "model_path": "./saved_models/fnn_optuna_sanity/best_model",
+  "scaler_path": "./data/norm/fnn_vector_scaler.pkl",
+  "action_space_file": "./data/actions.npy",
+  "best_action_threshold": 0.9,
+  "topo": true,
+  "check_overload": false,
+  "max_action_sim": 2030,
+  "subset": false,
+  "device": "cpu",
+  "allow_auto_crop": true
+}
