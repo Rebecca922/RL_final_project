@@ -1,0 +1,11 @@
+{
+    "agent_seed": 1752032165,
+    "backend_type": "LightSimBackend_l2rpn_wcci_2022LightSimBackend",
+    "chronics_max_timestep": "2017",
+    "chronics_path": "C:\\Users\\Qiwei\\data_grid2op\\l2rpn_wcci_2022\\chronics\\2050-01-03_13",
+    "cumulative_reward": 38019.30859375,
+    "env_seed": 87989972,
+    "env_type": "Environment_l2rpn_wcci_2022LightSimBackend",
+    "grid_path": "C:\\Users\\Qiwei\\data_grid2op\\l2rpn_wcci_2022\\grid.json",
+    "nb_timestep_played": 172
+}

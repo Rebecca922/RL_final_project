@@ -1,0 +1,52 @@
+{
+  "summary": {
+    "score_mean": 13.866242506419336,
+    "score_std": 32.93573074464738,
+    "score_median": 5.964138325219309,
+    "score_q1": 0.08832982432855374,
+    "score_q3": 27.159908173611633,
+    "survival_median": 324.5,
+    "mstcm": 463.0,
+    "n_master_seeds": 5,
+    "n_scenarios": 16,
+    "n_episode_runs": 80
+  },
+  "timing_summary": {
+    "total_act_calls": 48133.0,
+    "mean_of_scenario_mean_act_ms": 835.5633713113882,
+    "median_of_scenario_median_act_ms": 0.1443999999537482,
+    "min_scenario_act_ms": 0.02880000010918593,
+    "max_scenario_act_ms": 9176.4364,
+    "weighted_mean_act_ms": 802.9565807844962,
+    "total_act_time_s": 38648.70910290015,
+    "total_triggered_calls": 7105.0,
+    "mean_triggered_ms": 5412.389758953521,
+    "median_triggered_ms": 5305.373899999722,
+    "total_simulations": 14423150.0
+  },
+  "config": {
+    "env_name": "l2rpn_wcci_2022",
+    "backend": "lightsim",
+    "agent_kind": "custom",
+    "agent_module": null,
+    "agent_module_path": "solverAgent.py",
+    "agent_class": "GreedySolverAgent",
+    "agent_kwargs": {
+      "action_space_file": "./data/actions.npy",
+      "activation_threshold": 0.9,
+      "reversion_threshold": 0.8,
+      "max_actions": null,
+      "verbose": false,
+      "print_every": 100
+    },
+    "master_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_scenarios": 16,
+    "max_step": -1
+  }
+}

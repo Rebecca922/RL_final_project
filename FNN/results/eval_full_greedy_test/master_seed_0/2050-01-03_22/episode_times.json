@@ -1,0 +1,12 @@
+{
+    "Agent": {
+        "total": 710.9224650000033
+    },
+    "Env": {
+        "apply_act": 0.535875678062439,
+        "observation_computation": 0.5197380781173706,
+        "powerflow_computation": 0.5509573817253113,
+        "total": 1.606571078300476
+    },
+    "total": 712.9897466000002
+}

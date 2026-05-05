@@ -1,0 +1,8 @@
+{
+  "action_space_file": "./data/actions.npy",
+  "activation_threshold": 0.90,
+  "reversion_threshold": 0.80,
+  "max_actions": null,
+  "verbose": false,
+  "print_every": 100
+}

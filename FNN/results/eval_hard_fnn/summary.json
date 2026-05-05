@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "score_mean": 29.625902029856586,
+    "score_std": 5.7494502786832875,
+    "score_median": 29.625902029856586,
+    "score_q1": 26.75117689051494,
+    "score_q3": 32.50062716919823,
+    "survival_median": 873.0,
+    "mstcm": 873.0,
+    "n_master_seeds": 1,
+    "n_scenarios": 2,
+    "n_episode_runs": 2
+  },
+  "timing_summary": {
+    "total_act_calls": 1746.0,
+    "mean_of_scenario_mean_act_ms": 74.74959492688528,
+    "median_of_scenario_median_act_ms": 4.713100000000914,
+    "min_scenario_act_ms": 0.22449999999984982,
+    "max_scenario_act_ms": 9032.6259,
+    "weighted_mean_act_ms": 79.22043018327615,
+    "total_act_time_s": 138.31887110000017,
+    "total_triggered_calls": 0.0,
+    "mean_triggered_ms": NaN,
+    "median_triggered_ms": NaN,
+    "total_simulations": 0.0
+  },
+  "config": {
+    "env_name": "l2rpn_wcci_2022",
+    "backend": "lightsim",
+    "agent_kind": "custom",
+    "agent_module": null,
+    "agent_module_path": "FNNAgent.py",
+    "agent_class": "FNNAgent",
+    "agent_kwargs": {
+      "model_path": "./saved_models/hard_fnn_optuna_sanity/hard_fnn_trial_54651",
+      "action_space_path": "./data/actions.npy",
+      "subset": false,
+      "scaler": null,
+      "best_action_threshold": 0.9,
+      "topo": true,
+      "check_overload": false,
+      "max_action_sim": 2030
+    },
+    "master_seeds": [
+      0
+    ],
+    "n_scenarios": 2,
+    "max_step": -1
+  }
+}

@@ -1,0 +1,2 @@
+total_act_calls,mean_of_scenario_mean_act_ms,median_of_scenario_median_act_ms,min_scenario_act_ms,max_scenario_act_ms,weighted_mean_act_ms,total_act_time_s,total_triggered_calls,mean_triggered_ms,median_triggered_ms,total_simulations
+45827,505.6998673857137,6.2195580248953775,0.3210630384273827,27396.79327403428,341.37223869786624,15644.065582807118,0,,,0

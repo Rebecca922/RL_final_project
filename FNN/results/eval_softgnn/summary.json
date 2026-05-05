@@ -1,0 +1,55 @@
+{
+  "summary": {
+    "score_mean": 15.727279919926843,
+    "score_std": 27.17938225902951,
+    "score_median": 14.290855420066599,
+    "score_q1": 1.0219837928378723,
+    "score_q3": 31.1276526803395,
+    "survival_median": 437.0,
+    "mstcm": 575.0,
+    "n_master_seeds": 5,
+    "n_scenarios": 16,
+    "n_episode_runs": 80
+  },
+  "timing_summary": {
+    "total_act_calls": 45827.0,
+    "mean_of_scenario_mean_act_ms": 505.6998673857137,
+    "median_of_scenario_median_act_ms": 6.2195580248953775,
+    "min_scenario_act_ms": 0.3210630384273827,
+    "max_scenario_act_ms": 27396.79327403428,
+    "weighted_mean_act_ms": 341.37223869786624,
+    "total_act_time_s": 15644.065582807118,
+    "total_triggered_calls": 0.0,
+    "mean_triggered_ms": NaN,
+    "median_triggered_ms": NaN,
+    "total_simulations": 0.0
+  },
+  "config": {
+    "env_name": "l2rpn_wcci_2022",
+    "backend": "lightsim",
+    "agent_kind": "custom",
+    "agent_module": null,
+    "agent_module_path": "GNNAgent.py",
+    "agent_class": "GNNAgent",
+    "agent_kwargs": {
+      "model_path": "./saved_models/optuna_distributed_pruned/optuna_trial_10",
+      "action_space_file": "./data/actions.npy",
+      "action_space_path": "./data/actions.npy",
+      "scaler_path": "./datas/new/scaler_all.pkl",
+      "subset": true,
+      "topo": true,
+      "max_action_sim": 2030,
+      "best_action_threshold": 0.9,
+      "run_with_tf": false
+    },
+    "master_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n_scenarios": 16,
+    "max_step": -1
+  }
+}

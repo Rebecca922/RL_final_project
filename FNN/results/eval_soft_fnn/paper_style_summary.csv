@@ -1,0 +1,2 @@
+score_mean,score_std,score_median,score_q1,score_q3,survival_median,MSTCM,n_master_seeds,n_scenarios,n_episode_runs
+11.311364084285984,28.34014554618218,4.917271019701943,0.14544307458872652,22.366320956463788,251.5,378.0,5,16,80
